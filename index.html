@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Seekda Job Opportunity</title>
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+background:linear-gradient(135deg,#1f4037,#99f2c8);
+}
+
+.container{
+max-width:900px;
+margin:auto;
+padding:40px;
+}
+
+.card{
+background:white;
+padding:35px;
+border-radius:12px;
+box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+h1{
+text-align:center;
+color:#2c3e50;
+}
+
+.company{
+text-align:center;
+color:#777;
+margin-bottom:25px;
+}
+
+.section{
+margin-top:20px;
+line-height:1.7;
+}
+
+.highlight{
+background:#f0f7ff;
+padding:15px;
+border-left:5px solid #0077ff;
+margin-top:20px;
+}
+
+.example{
+background:#eaf9ea;
+padding:15px;
+border-left:5px solid #27ae60;
+margin-top:20px;
+}
+
+.startButton{
+text-align:center;
+margin-top:35px;
+}
+
+.startButton button{
+padding:14px 30px;
+font-size:18px;
+border:none;
+background:#0077ff;
+color:white;
+border-radius:8px;
+cursor:pointer;
+}
+
+.startButton button:hover{
+background:#005edb;
+}
+
+.popup{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+}
+
+.popup-content{
+background:white;
+padding:30px;
+border-radius:10px;
+max-width:400px;
+margin:120px auto;
+text-align:center;
+}
+
+.agent{
+display:block;
+background:#25D366;
+color:white;
+padding:12px;
+margin:10px 0;
+border-radius:6px;
+text-decoration:none;
+}
+
+.agent:hover{
+background:#1da851;
+}
+
+.close{
+margin-top:15px;
+display:inline-block;
+cursor:pointer;
+color:#888;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<h1>Join Our Team</h1>
+
+<div class="company">
+Company: <b>Seekda</b>
+</div>
+
+<div class="section">
+
+We provide <b>Booking Engine</b> solutions that support Direct Bookings,
+helping hoteliers increase their listing activity and improve booking performance.
+
+</div>
+
+<div class="section">
+
+<b>Basic Job-Scope:</b>
+
+<br><br>
+
+1. As a Compliance Analyst Representative, you earn incentives by helping hotels increase their revenue and evaluation.
+
+<br><br>
+
+2. After every order accomplished, the capital plus commission will be rebated within 10-15 minutes.
+
+<br><br>
+
+3. Each order commission is about 10%.
+
+</div>
+
+<div class="highlight">
+
+✅ One Booking → One Refund → One Commission
+
+</div>
+
+<div class="example">
+
+📌 Example
+
+If you complete a booking worth RM200  
+you may earn around RM30 commission.
+
+Some participants earn RM300-RM600 per day.
+
+</div>
+
+<div class="startButton">
+
+<button onclick="openPopup()">Start</button>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="popup" id="popup">
+
+<div class="popup-content">
+
+<h3>Select Support Agent</h3>
+
+<a class="agent" href="https://wa.me/601170028400" target="_blank">Service Desk 1</a>
+<a class="agent" href="https://wa.me/60176218546" target="_blank">Service Desk 2</a>
+<a class="agent" href="https://wa.me/601167639637" target="_blank">Service Desk 3</a>
+<a class="agent" href="https://wa.me/601169330210" target="_blank">Service Desk 4</a>
+<a class="agent" href="https://wa.me/60147003061" target="_blank">Service Desk 5</a>
+
+<div class="close" onclick="closePopup()">Close</div>
+
+</div>
+
+</div>
+
+<script>
+
+function openPopup(){
+document.getElementById("popup").style.display="block";
+}
+
+function closePopup(){
+document.getElementById("popup").style.display="none";
+}
+
+</script>
+
+</body>
+</html>
